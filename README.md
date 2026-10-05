@@ -1,6 +1,7 @@
 # Rawdah-Prayer-Booking
 A system for booking prayers in the Rawdah
-DESCRIPTION
+
+# DESCRIPTION
 Rawdah Appointment System is a hypothetical software system designed to organize the process of booking
 appointments to visit Al-Rawdah Al-Sharifah at the Prophet’s Mosque. The system allows users to create an
 account, enter their information, view available appointment times, and select a suitable time for their visit.
